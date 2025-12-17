@@ -4,7 +4,7 @@ $('#Signin').click(function(){
     $('#signin_text').hide();
     
 
-    setTimeout(function(){
+    //setTimeout(function(){
         //$('.toast-5s').toast('show')
         $username = $('#Email').val();
         $password = $('#Password').val();
@@ -31,7 +31,7 @@ $('#Signin').click(function(){
         });//end ajax
 
         //window.location = '?p=dashboard';
-    }, 2500)
+    //}, 2500)
     
 })
 

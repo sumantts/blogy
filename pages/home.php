@@ -1,39 +1,83 @@
-    <?php include('common/header.php');?>
-	<!-- <body oncopy="return false;" oncut="return false;" onpaste="return false;" oncontextmenu="return false;"> -->
-	<body>
-	
-	<!-- Navigation start -->
-	<?php include('common/nav.php');?>
-	<!-- Navigation end -->
 
-	<!-- Banner Start -->
-	<?php include('common/banner.php');?>
-	<!-- Banner End -->
 
-	<!-- Cinemania Start -->
-	<?php include('cinemania.php');?>
-	<!-- Cinemania End -->
+    <!--====== POST PART START ======-->
 
-	<!-- Adda Start -->
-	<?php include('adda.php');?>
-	<!-- Adda End -->
+    <div class="post-area">
+        <div class="container">
+            <div class="row post-slider">
+                <div class="col-lg-4">
+                    <div class="single__post">
+                        <div class="post-thumb">
+                            <img src="assets/images/post-1.jpg" alt="post">
+                        </div>
+                        <div class="post-content">
+                            <h4 class="title"><a href="#">The home decorations document: photograph of an empty plane</a></h4>
+                            <p>People have been infected in United…</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="single__post">
+                        <div class="post-thumb">
+                            <img src="assets/images/post-2.jpg" alt="post">
+                        </div>
+                        <div class="post-content">
+                            <h4 class="title"><a href="#">U.S. Response subash says he will label regions by risk of…</a></h4>
+                            <p>People have been infected in United…</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="single__post">
+                        <div class="post-thumb">
+                            <img src="assets/images/post-3.jpg" alt="post">
+                        </div>
+                        <div class="post-content">
+                            <h4 class="title"><a href="#">Stimul package will fundamentally transform the government.</a></h4>
+                            <p>People have been infected in United…</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="single__post">
+                        <div class="post-thumb">
+                            <img src="assets/images/post-2.jpg" alt="post">
+                        </div>
+                        <div class="post-content">
+                            <h4 class="title"><a href="#">U.S. Response subash says he will label regions by risk of…</a></h4>
+                            <p>People have been infected in United…</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-	<!-- PUBLIC CULTURE Start -->
-	<?php include('public_culture.php');?>
-	<!-- PUBLIC CULTURE End -->
+    <!--====== POST PART ENDS ======-->
 
-	<!-- Artwork Start -->
-	<?php include('art_work.php');?>
-	<!-- Artwork End -->
+    <!--====== POST GALLERY PART START ======-->
+    <?php include 'post_gallery.php';?>
+    <!--====== POST GALLERY PART ENDS ======-->
 
-	<!-- VIDEOS Start -->
-	<?php include('videos.php');?>
-	<!-- VIDEOS End -->
+    <!--====== FEATURE PART START ======-->
+    <?php include 'feature_news.php';?>
+    <!--====== FEATURE PART ENDS ======-->
 
-	<!-- PUBLIC HISTORY Start -->
-	<?php include('public_history.php');?>
-	<!-- PUBLIC HISTORY End -->
+    <!--====== TRENDING NEWS PART START ======-->
+    <?php include 'trending_news.php';?>
+    <!--====== TRENDING NEWS PART ENDS ======-->
 
-	<!-- Footer Start -->
-	<?php include('common/footer.php');?>
-	<!-- Footer End -->
+    <!--====== SINGLE PLAY POST PART START ======-->
+    <?php include 'single_play.php';?>
+    <!--====== SINGLE PLAY POST PART ENDS ======-->
+
+    <!--====== VIDEO NEWS PART START ======-->
+    <?php include 'video_news.php';?>
+    <!--====== VIDEO NEWS PART ENDS ======-->
+
+    <!--====== ALL POST PART START ======-->
+    <?php include 'all_post.php';?>
+    <!--====== ALL POST PART ENDS ======-->
+
+    
+

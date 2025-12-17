@@ -1,179 +1,320 @@
-<?php 
-    include 'studio/assets/php/footerCtrl.php';
-?>
+<!--====== FOOTER PART START ======-->
 
-<footer class="site-footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-4">
-					<div class="widget">
-						<h3 class="mb-4">About</h3>
-						<p><?=$about_us?></p>
-					</div> <!-- /.widget -->
-					<div class="widget">
-						<h3>Social</h3>
-						<ul class="list-unstyled social">
-							
-						<?php if($socials["instagram"] != ''){?>
-							<li><a href="<?=$socials["instagram"]?>" target="_blank"><span class="icon-instagram"></span></a></li>
-						<?php }?>
-						<?php if($socials["twitter"] != ''){?>
-							<li><a href="<?=$socials["twitter"]?>" target="_blank"><span class="icon-twitter"></span></a></li>
-						<?php }?>
-						<?php if($socials["facebook"] != ''){?>
-							<li><a href="<?=$socials["facebook"]?>" target="_blank"><span class="icon-facebook"></span></a></li>
-						<?php }?>
-						<?php if($socials["linkedin"] != ''){?>
-							<li><a href="<?=$socials["linkedin"]?>" target="_blank"><span class="icon-linkedin"></span></a></li>
-						<?php }?>
-						<?php if($socials["pinterest"] != ''){?>
-							<li><a href="<?=$socials["pinterest"]?>" target="_blank"><span class="icon-pinterest"></span></a></li>
-						<?php }?>
-						<?php if($socials["dribbble"] != ''){?>
-							<li><a href="<?=$socials["dribbble"]?>" target="_blank"><span class="icon-dribbble"></span></a></li>
-						<?php }?>
-						</ul>
-					</div> <!-- /.widget -->
-				</div> <!-- /.col-lg-4 -->
-				<div class="col-lg-4 ps-lg-5">
-					<div class="widget">
-						<h3 class="mb-4">Company</h3>
-						<ul class="list-unstyled float-start links">
-							<li><a href="?p=art_work">Art Work</a></li>
-							<li><a href="?p=cinemania">Cinemania</a></li>
-							<li><a href="?p=photo_stories">Photo Stories</a></li>
-							<li><a href="?p=public_history">Public History</a></li>
-						</ul>
-						<ul class="list-unstyled float-start links">
-							<li><a href="?p=adda">Adda</a></li>
-							<li><a href="?p=satire">Satire</a></li>
-							<li><a href="?p=op_ed">Op-Ed</a></li>
-							<li><a href="?p=public_culture">Public Culture</a></li>
-						</ul>
-					</div> <!-- /.widget -->
-				</div> <!-- /.col-lg-4 -->
-				<div class="col-lg-4">
-					<div class="widget">
-						<h3 class="mb-4">Recent Post Entry</h3>
-						<div class="post-entry-footer">
-							<ul>
-								<?php if(sizeof($recent_posts) > 0){
-									for($f = 0; $f < sizeof($recent_posts); $f++){?>
-								<li>
-									<a href="?p=read-more&pi=<?=$recent_posts[$f]->post_id?>">
-										<?php if($recent_posts[$f]->post_image != ''){?>
-										<img src="<?=$recent_posts[$f]->post_image?>" alt="Image placeholder" class="me-4 rounded">
-										<?php } ?>
-										<div class="text">
-											<h4><?=substr($recent_posts[$f]->post_title, 0, 100) . '...'?></h4>
-											<div class="post-meta">
-												<span class="mr-2"><?=date('jS. F, Y', strtotime($recent_posts[$f]->created_on))?></span>
-											</div>
-										</div>
-									</a>
-								</li>
-								<?php } } ?>								
-							</ul>
-						</div>
-
-
-					</div> <!-- /.widget -->
-				</div> <!-- /.col-lg-4 -->
-			</div> <!-- /.row -->
-
-			<div class="row">
-				<div class="col-12 text-center">
-          <!-- 
-              **==========
-              NOTE: 
-              Please don't remove this copyright link unless you buy the license here #/license/  
-              **==========
-            -->
-
-            <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script>. All Rights Reserved.</p>
-          </div>
+    <footer class="footer-area">
+        <div class="container">
+            <div class="footer-topbar">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-md-5">
+                        <div class="footer-logo">
+                            <a href="#"><img src="assets/images/<?=$logo?>" alt="<?=$title?>" width="90"></a>
+                            <ul>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-md-7">
+                        <div class="footer-newaletter">
+                            <div class="input-box">
+                                <input type="text" placeholder="Your email address">
+                                <button type="button">SIGN UP</button>
+                            </div>
+                            <p>We hate spam as much as you do</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-widget-area">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="footer-widget-right-border">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="widget widget-list">
+                                        <div class="section-title section-title-2">
+                                            <h3 class="title">News categories</h3>
+                                        </div>
+                                        <div class="list d-flex justify-content-between">
+                                            <ul>
+                                                <li><a href="#">Politics</a></li>
+                                                <li><a href="#">Business</a></li>
+                                                <li><a href="#">Technology</a></li>
+                                                <li><a href="#">Science</a></li>
+                                                <li><a href="#">Health</a></li>
+                                                <li><a href="#">Sports</a></li>
+                                                <li><a href="#">Entertainment</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="#">Education</a></li>
+                                                <li><a href="#">Obituaries</a></li>
+                                                <li><a href="#">Corrections</a></li>
+                                                <li><a href="#">Education</a></li>
+                                                <li><a href="#">Today’s Paper</a></li>
+                                                <li><a href="#">Corrections</a></li>
+                                                <li><a href="#">Foods</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="widget widget-list widget-list-2">
+                                        <div class="section-title section-title-2">
+                                            <h3 class="title">Living</h3>
+                                        </div>
+                                        <div class="list d-flex justify-content-between">
+                                            <ul>
+                                                <li><a href="#">Crossword</a></li>
+                                                <li><a href="#">Food</a></li>
+                                                <li><a href="#">Automobiles</a></li>
+                                                <li><a href="#">Education</a></li>
+                                                <li><a href="#">Health</a></li>
+                                                <li><a href="#">Magazine</a></li>
+                                                <li><a href="#">Weddings</a></li>
+                                            </ul>
+                                            <ul>
+                                                <li><a href="#">Classifieds</a></li>
+                                                <li><a href="#">Photographies</a></li>
+                                                <li><a href="#">NYT Store</a></li>
+                                                <li><a href="#">Journalisms</a></li>
+                                                <li><a href="#">Public Editor</a></li>
+                                                <li><a href="#">Tools & Services</a></li>
+                                                <li><a href="#">My Account</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="footer-twitter-post">
+                                <div class="row">
+                                    <div class="col-lg-5 col-md-5">
+                                        <div class="widget widget-list">
+                                            <div class="section-title section-title-2">
+                                                <h3 class="title">Opinion</h3>
+                                            </div>
+                                            <div class="list">
+                                                <ul>
+                                                    <li><a href="#">Today’s Opinion</a></li>
+                                                    <li><a href="#">Op-Ed Contributing</a></li>
+                                                    <li><a href="#">Contributing Writers</a></li>
+                                                    <li><a href="#">Business News</a></li>
+                                                    <li><a href="#">Collections</a></li>
+                                                    <li><a href="#">Today’s Paper</a></li>
+                                                    <li><a href="#">Saturday Review</a></li>
+                                                    <li><a href="#">Product Review</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-7 col-md-7">
+                                        <div class="widget widget-twitter-post">
+                                            <div class="twitter-post">
+                                                <div class="icon">
+                                                    <i class="fab fa-twitter"></i>
+                                                </div>
+                                                <div class="twitter-content">
+                                                    <p>Cyber Monday Sale, Save 33% on Jannah theme during our year-end Sale, Purchase a new license for your next project… <a href="#">@newspark #technology https://dribbble.com/subash_chandra</a></p>
+                                                    <span>March 26, 2020</span>
+                                                </div>
+                                            </div>
+                                            <div class="twitter-post">
+                                                <div class="icon">
+                                                    <i class="fab fa-twitter"></i>
+                                                </div>
+                                                <div class="twitter-content">
+                                                    <p>Cyber Monday Sale, Save 33% on Jannah theme during our year-end Sale, Purchase a new license for your next project… <a href="#">@newspark #technology https://dribbble.com/subash_chandra</a></p>
+                                                    <span>March 26, 2020</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="footer-rightbar mt-60">
+                            <div class="row">
+                                <div class="col-lg-12 col-md-6">
+                                    <div class="widget widget-news">
+                                        <div class="section-title section-title-2">
+                                            <h3 class="title">News categories</h3>
+                                        </div>
+                                        <div class="footer-news">
+                                            <div class="gallery_item gallery_item-style-2 footer_gallery_item">
+                                                <div class="gallery_item_content">
+                                                    <div class="post-meta">
+                                                        <div class="meta-categories">
+                                                            <a href="#" tabindex="0">TECHNOLOGY</a>
+                                                        </div>
+                                                        <div class="meta-date">
+                                                            <span>March 26, 2020</span>
+                                                        </div>
+                                                    </div>
+                                                    <h4 class="title"><a href="#" tabindex="0">Nancy zhang a chinese busy woman and dhaka</a></h4>
+                                                    <span>1</span>
+                                                </div>
+                                            </div>
+                                            <div class="gallery_item gallery_item-style-2 footer_gallery_item">
+                                                <div class="gallery_item_content">
+                                                    <div class="post-meta">
+                                                        <div class="meta-categories">
+                                                            <a href="#" tabindex="0">TECHNOLOGY</a>
+                                                        </div>
+                                                        <div class="meta-date">
+                                                            <span>March 26, 2020</span>
+                                                        </div>
+                                                    </div>
+                                                    <h4 class="title"><a href="#" tabindex="0">Success is not a good teacher failure makes you humble</a></h4>
+                                                    <span>2</span>
+                                                </div>
+                                            </div>
+                                            <div class="gallery_item gallery_item-style-2 footer_gallery_item">
+                                                <div class="gallery_item_content">
+                                                    <div class="post-meta">
+                                                        <div class="meta-categories">
+                                                            <a href="#" tabindex="0">TECHNOLOGY</a>
+                                                        </div>
+                                                        <div class="meta-date">
+                                                            <span>March 26, 2020</span>
+                                                        </div>
+                                                    </div>
+                                                    <h4 class="title"><a href="#" tabindex="0">Cheap smartphone sensor could help you old food safe</a></h4>
+                                                    <span>3</span>
+                                                </div>
+                                            </div>
+                                            <div class="gallery_item gallery_item-style-2 footer_gallery_item">
+                                                <div class="gallery_item_content">
+                                                    <div class="post-meta">
+                                                        <div class="meta-categories">
+                                                            <a href="#" tabindex="0">TECHNOLOGY</a>
+                                                        </div>
+                                                        <div class="meta-date">
+                                                            <span>March 26, 2020</span>
+                                                        </div>
+                                                    </div>
+                                                    <h4 class="title"><a href="#" tabindex="0">Class property employ ancho red multi humble</a></h4>
+                                                    <span>4</span>
+                                                </div>
+                                            </div>
+                                            <div class="gallery_item gallery_item-style-2 footer_gallery_item">
+                                                <div class="gallery_item_content">
+                                                    <div class="post-meta">
+                                                        <div class="meta-categories">
+                                                            <a href="#" tabindex="0">TECHNOLOGY</a>
+                                                        </div>
+                                                        <div class="meta-date">
+                                                            <span>March 26, 2020</span>
+                                                        </div>
+                                                    </div>
+                                                    <h4 class="title"><a href="#" tabindex="0">Best garden wing supplies for the horticu ltural</a></h4>
+                                                    <span>5</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-md-6">
+                                    <div class="widget wedget-service">
+                                        <div class="section-title section-title-2">
+                                            <h3 class="title">Newspark news services</h3>
+                                        </div>
+                                        <div class="service-item">
+                                            <ul>
+                                                <li><a href="#"><i class="fal fa-mobile-android-alt"></i> On your mobile</a></li>
+                                                <li><a href="#"><i class="fal fa-microphone-alt"></i> On smart speakers</a></li>
+                                                <li><a href="#"><i class="fal fa-envelope"></i> Contact Newspark news</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div> <!-- /.container -->
-    </footer> <!-- /.site-footer -->
-
-    <!-- Preloader -->
-    <div id="overlayer"></div>
-    <div class="loader">
-    	<div class="spinner-border text-primary" role="status">
-    		<span class="visually-hidden">Loading...</span>
-    	</div>
+    </footer>
+    <div class="footer-copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="copyright-item d-block d-md-flex justify-content-between align-items-center">
+                        <p> &copy; <?=date('Y')?>, All Rights Reserved | Designed By: Cammet (Bablu)</p>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Advertise</a></li>
+                            <li><a href="#">Privacy & Policy</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
+    <!--====== FOOTER PART ENDS ======-->
 
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/tiny-slider.js"></script>
+    <!--====== GO TO TOP PART START ======-->
 
-    <script src="js/flatpickr.min.js"></script>
+    <div class="go-top-area">
+        <div class="go-top-wrap">
+            <div class="go-top-btn-wrap">
+                <div class="go-top go-top-btn">
+                    <i class="fa fa-angle-double-up"></i>
+                    <i class="fa fa-angle-double-up"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--====== GO TO TOP PART ENDS ======-->
+	
+
+    <!--====== PART START ======-->
+
+    <section class="">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== PART ENDS ======-->
 
 
-    <script src="js/aos.js"></script>
-    <script src="js/glightbox.min.js"></script>
-    <script src="js/navbar.js"></script>
-    <script src="js/counter.js"></script>
-    <script src="js/custom.js"></script>
+    <!--====== jquery js ======-->
+    <script src="assets/js/vendor/modernizr-3.6.0.min.js"></script>
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
 
-	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
 
-	<!-- <script>
-		document.addEventListener('contextmenu', event => event.preventDefault());		
-	</script> -->
-	<script>
-		// disable right click
-		/*document.addEventListener('contextmenu', event => event.preventDefault());
-	
-		document.onkeydown = function (e) {
-	
-			// disable F12 key
-			if(e.keyCode == 123) {
-				return false;
-			}
-	
-			// disable I key
-			if(e.ctrlKey && e.shiftKey && e.keyCode == 73){
-				return false;
-			}
-	
-			// disable J key
-			if(e.ctrlKey && e.shiftKey && e.keyCode == 74) {
-				return false;
-			}
-	
-			// disable S key
-			if(e.ctrlKey && e.keyCode == 83) {
-				return false;
-			}
-	
-			// disable U key
-			if(e.ctrlKey && e.keyCode == 85) {
-				return false;
-			}
-	
-			// disable Print Screen key
-			if(e.keyCode == 44) {
-				alert('print')
-				return false;
-			}
-		}*/
-	
-	</script>
+    <!--====== Bootstrap js ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
 
-	<!-- <script language="javascript">
-		var noPrint=true;
-		var noCopy=true;
-		var noScreenshot=true;
-		var autoBlur=true;
-	</script>
-	
-	<script type="text/javascript" src="https://pdfanticopy.com/noprint.js"></script> -->
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
-    <script src="js/function.js"></script>
+    <!--====== Slick js ======-->
+    <script src="assets/js/slick.min.js"></script>
 
-  </body>
-  </html>
+    <!--====== nice select js ======-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+
+    <!--====== stellarnav js ======-->
+    <script src="assets/js/stellarnav.min.js"></script>
+
+    <!--====== circle progress js ======-->
+    <script src="assets/js/circle-progress.min.js"></script>
+
+    <!--====== Magnific Popup js ======-->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+
+    <!--====== Main js ======-->
+    <script src="assets/js/main.js"></script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"05c60afabf3e4b64ba091c1c292eafc9","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+</html>

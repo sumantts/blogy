@@ -37,7 +37,7 @@
 		}
 
 		$return_result['status'] = $status;
-		sleep(2);
+		//sleep(2);
 		echo json_encode($return_result);
 	}//end function doLogin
 	

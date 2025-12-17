@@ -1,95 +1,203 @@
+<!--====== HEADER PART START ======-->
 
-<div class="site-mobile-menu site-navbar-target">
-		<div class="site-mobile-menu-header">
-			<div class="site-mobile-menu-close">
-				<span class="icofont-close js-menu-toggle"></span>
-			</div>
-		</div>
-		<div class="site-mobile-menu-body"></div>
-	</div>
+    <header class="header-area">
+        <div class="header-topbar">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <div class="topbar-trending">
+                            <span>Trending</span>
+                            <div class="trending-slider">
+                                <div class="trending-item">
+                                    <p>Top 10 Best Movies of 2018 So Far: Great Movies To Watch Now </p>
+                                </div>
+                                <div class="trending-item">
+                                    <p>Top 10 Best Movies of 2018 So Far: Great Movies To Watch Now </p>
+                                </div>
+                                <div class="trending-item">
+                                    <p>Top 10 Best Movies of 2018 So Far: Great Movies To Watch Now </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="topbar-social d-flex align-items-center">
+                            <p>Thursday, March 26, 2020</p>
+                            <div class="social">
+                                <ul>
+                                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-centerbar">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4">
+                        <div class="logo">
+                            <a href="/home">
+                                <img src="assets/images/<?=$logo?>" alt="<?=$title?>" width="90">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="header-centerbar-ad">
+                            <a href="#"><img src="assets/images/ad/ad-1.png" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-menubar">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8 col-sm-3 col-3">
+                        <div class="header-menu">
+                            <div class="stellarnav">
+                                <ul>
+                                    <li><a class="active" href="">Home</a>
+                                        <ul>
+                                            <li><a href="index.html">Home 1</a>
+                                                <ul>
+                                                    <li><a href="index-v-1.1.html">Virsion 1</a></li>
+                                                    <li><a href="index-v-1.2.html">Virsion 2</a></li>
+                                                    <li><a href="index-v-1.3.html">Virsion 3</a></li>
+                                                    <li><a href="index-v-1.4.html">Virsion 4</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="index-2.html">Home 2</a>
+                                                <ul>
+                                                    <li><a href="index-v-2.1.html">Virsion 1</a></li>
+                                                    <li><a href="index-v-2.2.html">Virsion 2</a></li>
+                                                    <li><a href="index-v-2.3.html">Virsion 3</a></li>
+                                                    <li><a href="index-v-2.4.html">Virsion 4</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="index-3.html">Home 3</a>
+                                                <ul>
+                                                    <li><a href="index-v-3.1.html">Virsion 1</a></li>
+                                                    <li><a href="index-v-3.2.html">Virsion 2</a></li>
+                                                    <li><a href="index-v-3.3.html">Virsion 3</a></li>
+                                                    <li><a href="index-v-3.4.html">Virsion 4</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="index-4.html">Home 4</a>
+                                                <ul>
+                                                    <li><a href="index-v-4.1.html">Virsion 1</a></li>
+                                                    <li><a href="index-v-4.2.html">Virsion 2</a></li>
+                                                    <li><a href="index-v-4.3.html">Virsion 3</a></li>
+                                                    <li><a href="index-v-4.4.html">Virsion 4</a></li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="">Pages</a>
+                                        <ul>
+                                            <li><a href="about-us.html">About Us</a></li>
+                                            <li><a href="archive.html">Archive</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                            <li><a href="404.html">404</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="">Posts</a>
 
-	<nav class="site-nav">
-		<div class="container">
-			<div class="menu-bg-wrap">
-				<div class="site-navigation">
-					<div class="row g-0 align-items-center">
-						<div class="col-2">
-							<a href="?p=home" class="logo m-0 float-start">
-								<img src="images/golocal_logo.png" style="width: 100%;">
-							</a>
-						</div>
-						<div class="col-8 text-center">
-							<!-- <form action="#" class="search-form d-inline-block d-lg-none">
-								<input type="text" class="form-control" placeholder="Search...">
-								<span class="bi-search"></span>
-							</form> -->
+                                        <ul>
+                                            <li class="has-sub"><a href="#">General Posts</a>
+                                                <ul>
+                                                    <li><a href="post-1.html">Post 1</a>
+                                                    </li>
+                                                    <li><a href="post-2.html">Post 2</a>
+                                                    </li>
+                                                    <li><a href="post-3.html">Post 3</a>
+                                                    </li>
+                                                </ul>
+                                                <a class="dd-toggle" href="#"><span class="icon-plus"></span></a>
+                                            </li>
+                                            <li class="has-sub"><a href="#">Video Posts</a>
+                                                <ul>
+                                                    <li><a href="#">Video Style 1</a>
+                                                    </li>
+                                                    <li><a href="#">Video Style 2</a>
+                                                    </li>
+                                                    <li><a href="#">Video Style 3</a>
+                                                    </li>
+                                                </ul>
+                                                <a class="dd-toggle" href="#"><span class="icon-plus"></span></a>
+                                            </li>
+                                            <li class="has-sub"><a href="#">Audio Posts</a>
+                                                <ul>
+                                                    <li><a href="#">Audio Style 1</a>
+                                                    </li>
+                                                    <li><a href="#">Audio Style 2</a>
+                                                    </li>
+                                                    <li><a href="#">Audio Style 3</a>
+                                                    </li>
+                                                </ul>
+                                                <a class="dd-toggle" href="#"><span class="icon-plus"></span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="">Categories </a>
+                                        <ul>
+                                            <li class="active"><a href="business.html">Business</a>
+                                            </li>
+                                            <li><a href="entertainment.html">Entertainment</a>
+                                            </li>
+                                            <li><a href="features.html">Features</a>
+                                            </li>
+                                            <li><a href="sports.html">Sports</a>
+                                            </li>
+                                            <li><a href="trending.html">Trending</a>
+                                            </li>
+                                            <li><a href="technology.html">Technology</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="">World</a></li>
+                                    <li><a href="">Sports</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div><!-- .stellarnav -->
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-9 col-9">
+                        <div class="header-menu-rightbar">
+                            <div class="header-menu-search">
+                                <ul>
+                                    <li><a href="#"><i class="fal fa-search"></i></a></li>
+                                    <li><a href="#"><i class="fal fa-user-circle"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="nice-select-item">
+                                <select>
+                                    <option data-display="English">English</option>
+                                    <option value="1">Bangla</option>
+                                    <option value="2">Hindi</option>
+                                    <option value="3">option</option>
+                                    <option value="4">Potato</option>
+                                </select>
+                            </div>
+                            <div class="header-temperature">
+                                <div class="icon">
+                                    <img src="assets/images/temperature-icon.svg" alt="">
+                                </div>
+                                <div class="temperature-content text-center">
+                                    <h5 class="title">13 <sup>0<sub>C</sub></sup></h5>
+                                    <p>San Francisco</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-							<ul class="js-clone-nav d-none d-lg-inline-block text-start site-menu mx-auto">
-								<li <?php if($p == 'home'){?>  class="active" <?php } ?>><a href="?p=home">Home</a></li>
+        </div>
+    </header>
 
-								<li class="has-children <?php if($p == 'articulture' || $p == 'art_work' || $p == 'photo_stories'){?> active <?php } ?>">
-									<a href="javascript: void(0)">Artify</a>
-									<ul class="dropdown">
-										<li><a href="?p=articulture">Articulture</a></li>
-										<li><a href="?p=art_work">Art Work</a></li>
-										<li><a href="?p=photo_stories">Photo Stories</a></li>
-									</ul>
-								</li>
-								<!-- <li class="has-children">
-									<a href="category.html">Pages</a>
-									<ul class="dropdown">
-										<li><a href="search-result.html">Search Result</a></li>
-										<li><a href="blog.html">Blog</a></li>
-										<li><a href="single.html">Blog Single</a></li>
-										<li><a href="category.html">Category</a></li>
-										<li><a href="about.html">About</a></li>
-										<li><a href="contact.html">Contact Us</a></li>
-										<li><a href="#">Menu One</a></li>
-										<li><a href="#">Menu Two</a></li>
-										<li class="has-children">
-											<a href="#">Dropdown</a>
-											<ul class="dropdown">
-												<li><a href="#">Sub Menu One</a></li>
-												<li><a href="#">Sub Menu Two</a></li>
-												<li><a href="#">Sub Menu Three</a></li>
-											</ul>
-										</li>
-									</ul>
-								</li> -->
-								<li <?php if($p == 'cinemania'){?>  class="active" <?php } ?>><a href="?p=cinemania">Cinemania</a></li>
-								<li class="has-children <?php if($p == 'adda' || $p == 'satire' || $p == 'op_ed' || $p == 'letters_to_the_editor' || $p == 'indept-reportage' || $p == 'righting-the-wrong'){?> active <?php } ?>">
-									<a href="javascript: void(0)">Polity Adda</a>
-									<ul class="dropdown">
-										<li><a href="?p=adda">Adda</a></li>
-										<li><a href="?p=satire">Satire</a></li>
-										<li><a href="?p=op_ed">Op-Ed</a></li>
-										<li><a href="?p=letters_to_the_editor">Letters to the Editor</a></li>
-										<li><a href="?p=indept-reportage">Indept Reportage</a></li>
-										<li><a href="?p=righting-the-wrong">Righting the Wrong</a></li>
-									</ul>
-								</li>
-								<li <?php if($p == 'public_culture'){?>  class="active" <?php } ?>><a href="?p=public_culture">Public Culture</a></li>
-								<li <?php if($p == 'public_history'){?>  class="active" <?php } ?>><a href="?p=public_history">Public History</a></li>
-								<li class="has-children <?php if($p == 'podcasts_sahityacharcha'){?> active <?php } ?>">
-									<a href="javascript: void(0)">Tell Tale</a>
-									<ul class="dropdown">
-										<li><a href="?p=podcasts_sahityacharcha">Podcasts Sahityacharcha</a></li>
-									</ul>
-								</li>
-								<li <?php if($p == 'authors' || $p == 'my-bio'){?>  class="active" <?php } ?>><a href="?p=authors">Authors</a></li>
-							</ul>
-						</div>
-						<div class="col-2 text-end">
-							<a href="#" class="burger ms-auto float-end site-menu-toggle js-menu-toggle d-inline-block d-lg-none light">
-								<span></span>
-							</a>
-							<!-- <form action="#" class="search-form d-none d-lg-inline-block">
-								<input type="text" class="form-control" placeholder="Search...">
-								<span class="bi-search"></span>
-							</form> -->
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</nav>
+    <!--====== HEADER PART ENDS ======-->
